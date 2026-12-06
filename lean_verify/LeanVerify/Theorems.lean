@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms titan_scale_datastore_reentrancy_blocked
+#print axioms titan_scale_datastore_underpaid_rejected
+#print axioms titan_scale_datastore_zero_owner_rejected
+#print axioms titan_scale_datastore_mint_preserves_cap
+#print axioms titan_scale_datastore_mint_conserves_supply_diff
+end LeanVerify
